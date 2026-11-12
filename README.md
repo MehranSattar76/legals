@@ -1,0 +1,6 @@
+# Legal Documents & Privacy Policies — Mobile Ecosystem
+
+Centralized legal repository hosting privacy policies, terms of service, and regulatory disclosures for all Android applications developed by Mehran Sattar (MZ Developers).
+
+## Applications
+- [Ping Booster: Fix Game Lag](ping-booster/privacy.html)
