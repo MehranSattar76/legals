@@ -5,3 +5,4 @@ Centralized legal repository hosting privacy policies, terms of service, and reg
 ## Applications
 - [Ping Booster: Fix Game Lag](ping-booster/privacy.html)
 - [BT HID Remote: PC Mouse & Keyboard](BT_HID_Remote/privacy.html)
+- [HealthDecodedPublisher (Pinterest API)](health-decoded-publisher/privacy.html)
